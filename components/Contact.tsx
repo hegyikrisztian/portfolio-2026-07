@@ -61,6 +61,12 @@ export default function Contact() {
               </svg>
               hegyi-krisztián
             </a>
+            <a href="/cv/cv_en_pdf.pdf" target="_blank" rel="noopener noreferrer" className={styles.directLink} download>
+              CV (EN)
+            </a>
+            <a href="/cv/cv_hu_pdf.pdf" target="_blank" rel="noopener noreferrer" className={styles.directLink} download>
+              CV (HU)
+            </a>
           </div>
 
           <form className={styles.form} onSubmit={handleSubmit}>
